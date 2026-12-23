@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Результаты и журнал работы утилиты
+data/output.json
+data/app.log
+# Файлы для проверки негативных сценариев
+data/empty.json
+data/broken.json
