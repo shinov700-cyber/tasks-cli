@@ -5,7 +5,7 @@
 ![Tests](https://img.shields.io/badge/tests-27%20passed-brightgreen)
 
 CLI-утилита для обработки списка задач: фильтрация, анализ и статистика.
-Репозиторий: https://github.com/USERNAME/tasks-cli
+Репозиторий: https://github.com/shinov700-cyber/tasks-cli
 
 ## Вариант и предметная область
 
@@ -42,7 +42,7 @@ tasks-cli/
 Нужен Python 3.9+. Внешних зависимостей нет (`requirements.txt` содержит только комментарий).
 
 ```bash
-git clone https://github.com/USERNAME/tasks-cli.git
+git clone https://github.com/shinov700-cyber/tasks-cli.git
 cd tasks-cli
 ```
 
@@ -105,4 +105,4 @@ python -m unittest discover tests -v
 
 ## Автор
 
-ФИО, группа - заполнить. ЛР 10, курс «Программирование на Python».
+Щинов Никита Антонович, группа - ИТ-5, ЛР 10, 1 курс, «Язык программирования Python».
