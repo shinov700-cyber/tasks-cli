@@ -1,0 +1,10 @@
+[
+  {"title": "Сдать лабу", "priority": 5, "status": "open", "days_left": 2},
+  {"title": "Починить баг", "priority": 4, "status": "open", "days_left": 1},
+  {"title": "Написать тесты", "priority": 3, "status": "done", "days_left": 4},
+  {"title": "Обновить доки", "priority": 2, "status": "open", "days_left": 9},
+  {"title": "Код-ревью", "priority": 4, "status": "open", "days_left": 5},
+  {"title": "Релиз", "priority": 5, "status": "done", "days_left": 7},
+  {"title": "Настроить CI", "priority": 3, "status": "open", "days_left": 3},
+  {"title": "Разобрать почту", "priority": 1, "status": "done", "days_left": 10}
+]
